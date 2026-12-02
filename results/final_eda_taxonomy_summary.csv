@@ -1,0 +1,8 @@
+taxonomy_group,n_columns,n_empty_100pct,n_constant,mean_missing_pct
+1. Alvo e Target/Catalog Leakage,12,0,3,8.308333333333334
+"2. Identificadores, Coordenadas e Metadados",19,0,5,1.9905263157894733
+3. Estrutural: 100% Vazias (NaN),24,24,0,100.0
+4. Estrutural: Constantes Físicas (variância zero),3,0,3,3.7999999999999994
+5. Incertezas / Erros de Medição Populados,47,0,0,4.6868085106383
+6. Excluídas por Critério Metodológico (época/posição/catálogo/Robovetter),6,0,0,4.395
+"7. Atributos Físicos/Observacionais Retidos (F42, contendo F12)",42,0,0,4.465952380952381

@@ -1,0 +1,1261 @@
+feature_set,model,fold,feature,importance_auc_drop
+F42,Logistic Regression,1,koi_period,0.005190187479251596
+F42,Logistic Regression,1,koi_impact,0.001183757622350834
+F42,Logistic Regression,1,koi_duration,0.010923767756364434
+F42,Logistic Regression,1,koi_depth,0.07499606870162334
+F42,Logistic Regression,1,koi_ror,0.29364090647004365
+F42,Logistic Regression,1,koi_dor,0.10412000069889764
+F42,Logistic Regression,1,koi_incl,0.010612758373665664
+F42,Logistic Regression,1,koi_sma,0.11604319186483329
+F42,Logistic Regression,1,koi_ldm_coeff1,0.016991071584575468
+F42,Logistic Regression,1,koi_ldm_coeff2,0.010374259605472535
+F42,Logistic Regression,1,koi_prad,0.0946787692415216
+F42,Logistic Regression,1,koi_teq,0.02429717121241255
+F42,Logistic Regression,1,koi_insol,0.021656212325057322
+F42,Logistic Regression,1,koi_model_snr,0.014545803994199313
+F42,Logistic Regression,1,koi_num_transits,0.012592385511855287
+F42,Logistic Regression,1,koi_max_sngle_ev,0.035175510631978144
+F42,Logistic Regression,1,koi_max_mult_ev,0.004768228120140594
+F42,Logistic Regression,1,koi_steff,0.013431062498908153
+F42,Logistic Regression,1,koi_slogg,0.023683888665630114
+F42,Logistic Regression,1,koi_srad,0.07557877448325274
+F42,Logistic Regression,1,koi_kepmag,0.0
+F42,Logistic Regression,1,koi_smet,0.022876662065591646
+F42,Logistic Regression,1,koi_srho,0.01975171666695801
+F42,Logistic Regression,1,koi_smass,0.006066430206349604
+F42,Logistic Regression,1,koi_gmag,0.05595548022993739
+F42,Logistic Regression,1,koi_rmag,-1.0483462338073402e-05
+F42,Logistic Regression,1,koi_imag,0.03089913161986979
+F42,Logistic Regression,1,koi_zmag,0.003509339017699742
+F42,Logistic Regression,1,koi_jmag,0.00017472437230281468
+F42,Logistic Regression,1,koi_hmag,7.687872381330063e-05
+F42,Logistic Regression,1,koi_kmag,-1.8346059091745027e-05
+F42,Logistic Regression,1,koi_fwm_stat_sig,0.005820942463264323
+F42,Logistic Regression,1,koi_fwm_srao,8.561494242842471e-05
+F42,Logistic Regression,1,koi_fwm_sdeco,2.3587790260992668e-05
+F42,Logistic Regression,1,koi_fwm_prao,0.00016948264113372246
+F42,Logistic Regression,1,koi_fwm_pdeco,0.0007836388097777425
+F42,Logistic Regression,1,koi_dicco_mra,1.0483462338339855e-05
+F42,Logistic Regression,1,koi_dicco_mdec,0.00020005940628671227
+F42,Logistic Regression,1,koi_dicco_msky,0.0013392623137002068
+F42,Logistic Regression,1,koi_dikco_mra,0.00042894833400326516
+F42,Logistic Regression,1,koi_dikco_mdec,0.0007548092883477686
+F42,Logistic Regression,1,koi_dikco_msky,0.0738210472978877
+F42,Logistic Regression,2,koi_period,0.010057134869743
+F42,Logistic Regression,2,koi_impact,0.00033634441668271007
+F42,Logistic Regression,2,koi_duration,0.008137787639997862
+F42,Logistic Regression,2,koi_depth,0.08948246640923938
+F42,Logistic Regression,2,koi_ror,0.30511418237729987
+F42,Logistic Regression,2,koi_dor,0.09541435884891578
+F42,Logistic Regression,2,koi_incl,0.011576363286914915
+F42,Logistic Regression,2,koi_sma,0.09918491080320797
+F42,Logistic Regression,2,koi_ldm_coeff1,0.015304981391854388
+F42,Logistic Regression,2,koi_ldm_coeff2,0.011685566019604044
+F42,Logistic Regression,2,koi_prad,0.11183408173606138
+F42,Logistic Regression,2,koi_teq,0.01696311568500688
+F42,Logistic Regression,2,koi_insol,0.02760295633637937
+F42,Logistic Regression,2,koi_model_snr,0.009917355371900794
+F42,Logistic Regression,2,koi_num_transits,0.011538797546869794
+F42,Logistic Regression,2,koi_max_sngle_ev,0.03795799626089842
+F42,Logistic Regression,2,koi_max_mult_ev,0.003356455191934704
+F42,Logistic Regression,2,koi_steff,0.005017210350671819
+F42,Logistic Regression,2,koi_slogg,0.04159051596107146
+F42,Logistic Regression,2,koi_srad,0.12700714622682718
+F42,Logistic Regression,2,koi_kepmag,0.0005285412262156841
+F42,Logistic Regression,2,koi_smet,0.010582181608512587
+F42,Logistic Regression,2,koi_srho,0.014464557161078395
+F42,Logistic Regression,2,koi_smass,0.0037757936854611483
+F42,Logistic Regression,2,koi_gmag,0.058991316198696575
+F42,Logistic Regression,2,koi_rmag,-0.0002996522984991312
+F42,Logistic Regression,2,koi_imag,0.025231072982370307
+F42,Logistic Regression,2,koi_zmag,0.001689584680167
+F42,Logistic Regression,2,koi_jmag,-8.736218615190694e-07
+F42,Logistic Regression,2,koi_hmag,0.005343944926877819
+F42,Logistic Regression,2,koi_kmag,0.008237380532210414
+F42,Logistic Regression,2,koi_fwm_stat_sig,0.008949382349343948
+F42,Logistic Regression,2,koi_fwm_srao,3.407125259897725e-05
+F42,Logistic Regression,2,koi_fwm_sdeco,1.3104327922697223e-05
+F42,Logistic Regression,2,koi_fwm_prao,0.00022714168399353695
+F42,Logistic Regression,2,koi_fwm_pdeco,0.0018232488249785516
+F42,Logistic Regression,2,koi_dicco_mra,-1.9219680953308504e-05
+F42,Logistic Regression,2,koi_dicco_mdec,-0.0002061747593172125
+F42,Logistic Regression,2,koi_dicco_msky,0.0015664039976935663
+F42,Logistic Regression,2,koi_dikco_mra,0.0003905089720964483
+F42,Logistic Regression,2,koi_dikco_mdec,0.0010597033180158144
+F42,Logistic Regression,2,koi_dikco_msky,0.06876365034158613
+F42,Logistic Regression,3,koi_period,0.006633410794471706
+F42,Logistic Regression,3,koi_impact,-0.00023063617143959103
+F42,Logistic Regression,3,koi_duration,0.011303793266122608
+F42,Logistic Regression,3,koi_depth,0.08823755525658275
+F42,Logistic Regression,3,koi_ror,0.2945040448692188
+F42,Logistic Regression,3,koi_dor,0.06813726346688095
+F42,Logistic Regression,3,koi_incl,0.01019691436758512
+F42,Logistic Regression,3,koi_sma,0.11955515174811733
+F42,Logistic Regression,3,koi_ldm_coeff1,0.006418499816539414
+F42,Logistic Regression,3,koi_ldm_coeff2,0.009870179791379052
+F42,Logistic Regression,3,koi_prad,0.11230758478500162
+F42,Logistic Regression,3,koi_teq,0.01717890028480067
+F42,Logistic Regression,3,koi_insol,0.01765851868677155
+F42,Logistic Regression,3,koi_model_snr,0.015556584487970126
+F42,Logistic Regression,3,koi_num_transits,0.010249331679275931
+F42,Logistic Regression,3,koi_max_sngle_ev,0.03577568885083773
+F42,Logistic Regression,3,koi_max_mult_ev,0.0035093390176996085
+F42,Logistic Regression,3,koi_steff,0.006155539636223772
+F42,Logistic Regression,3,koi_slogg,0.05119249384096589
+F42,Logistic Regression,3,koi_srad,0.12671186203763565
+F42,Logistic Regression,3,koi_kepmag,0.0
+F42,Logistic Regression,3,koi_smet,0.01767337025841731
+F42,Logistic Regression,3,koi_srho,0.025795432704908007
+F42,Logistic Regression,3,koi_smass,0.0034997291772229434
+F42,Logistic Regression,3,koi_gmag,0.06751437107962188
+F42,Logistic Regression,3,koi_rmag,0.0
+F42,Logistic Regression,3,koi_imag,0.029501336641448116
+F42,Logistic Regression,3,koi_zmag,0.00571872870546708
+F42,Logistic Regression,3,koi_jmag,0.0
+F42,Logistic Regression,3,koi_hmag,0.0048625792811839205
+F42,Logistic Regression,3,koi_kmag,0.007817168416822406
+F42,Logistic Regression,3,koi_fwm_stat_sig,0.007453741722432827
+F42,Logistic Regression,3,koi_fwm_srao,-4.455471493720608e-05
+F42,Logistic Regression,3,koi_fwm_sdeco,-8.736218614746605e-07
+F42,Logistic Regression,3,koi_fwm_prao,4.0186605629610736e-05
+F42,Logistic Regression,3,koi_fwm_pdeco,0.002175318435168494
+F42,Logistic Regression,3,koi_dicco_mra,1.921968095333071e-05
+F42,Logistic Regression,3,koi_dicco_mdec,3.0576765153011995e-05
+F42,Logistic Regression,3,koi_dicco_msky,0.0027580242167979828
+F42,Logistic Regression,3,koi_dikco_mra,0.0005669805881221901
+F42,Logistic Regression,3,koi_dikco_mdec,0.00015288382576486014
+F42,Logistic Regression,3,koi_dikco_msky,0.08349466217042614
+F42,Logistic Regression,4,koi_period,0.002569512536769869
+F42,Logistic Regression,4,koi_impact,0.00010768314890048369
+F42,Logistic Regression,4,koi_duration,0.00967572489144144
+F42,Logistic Regression,4,koi_depth,0.07713527805014712
+F42,Logistic Regression,4,koi_ror,0.297152962599804
+F42,Logistic Regression,4,koi_dor,0.06407234906849706
+F42,Logistic Regression,4,koi_incl,0.007064189662417819
+F42,Logistic Regression,4,koi_sma,0.1360896133912314
+F42,Logistic Regression,4,koi_ldm_coeff1,0.01644750665359305
+F42,Logistic Regression,4,koi_ldm_coeff2,0.009870955315870632
+F42,Logistic Regression,4,koi_prad,0.10045349488723918
+F42,Logistic Regression,4,koi_teq,0.016204125227623
+F42,Logistic Regression,4,koi_insol,0.022069792688051648
+F42,Logistic Regression,4,koi_model_snr,0.016529801092590037
+F42,Logistic Regression,4,koi_num_transits,0.010783197926880561
+F42,Logistic Regression,4,koi_max_sngle_ev,0.037496498108978926
+F42,Logistic Regression,4,koi_max_mult_ev,0.0035255287855443075
+F42,Logistic Regression,4,koi_steff,0.004482420507073859
+F42,Logistic Regression,4,koi_slogg,0.0254736307606108
+F42,Logistic Regression,4,koi_srad,0.11903015128169218
+F42,Logistic Regression,4,koi_kepmag,7.353971144430371e-05
+F42,Logistic Regression,4,koi_smet,0.008467572489144337
+F42,Logistic Regression,4,koi_srho,0.023719183359013952
+F42,Logistic Regression,4,koi_smass,0.009568041742541066
+F42,Logistic Regression,4,koi_gmag,0.04480056730634554
+F42,Logistic Regression,4,koi_rmag,4.377363776442156e-05
+F42,Logistic Regression,4,koi_imag,0.027309497128449434
+F42,Logistic Regression,4,koi_zmag,0.002852290236727928
+F42,Logistic Regression,4,koi_jmag,-1.7509455105590987e-06
+F42,Logistic Regression,4,koi_hmag,-0.00010243031236860656
+F42,Logistic Regression,4,koi_kmag,0.0018927720969324157
+F42,Logistic Regression,4,koi_fwm_stat_sig,0.008252206191343392
+F42,Logistic Regression,4,koi_fwm_srao,-0.00015583415044118087
+F42,Logistic Regression,4,koi_fwm_sdeco,2.451323714811604e-05
+F42,Logistic Regression,4,koi_fwm_prao,0.00015846056870716385
+F42,Logistic Regression,4,koi_fwm_pdeco,0.0007266423868889982
+F42,Logistic Regression,4,koi_dicco_mra,-1.0505673063421205e-05
+F42,Logistic Regression,4,koi_dicco_mdec,9.542653032648118e-05
+F42,Logistic Regression,4,koi_dicco_msky,0.0027559882336462005
+F42,Logistic Regression,4,koi_dikco_mra,0.0002328757529066472
+F42,Logistic Regression,4,koi_dikco_mdec,0.0019225381706121868
+F42,Logistic Regression,4,koi_dikco_msky,0.0786927440818042
+F42,Logistic Regression,5,koi_period,0.005493591539431253
+F42,Logistic Regression,5,koi_impact,0.000411472194985274
+F42,Logistic Regression,5,koi_duration,0.009495377503852053
+F42,Logistic Regression,5,koi_depth,0.07560495167390387
+F42,Logistic Regression,5,koi_ror,0.2863023532707662
+F42,Logistic Regression,5,koi_dor,0.10582889760470648
+F42,Logistic Regression,5,koi_incl,0.007145608628659428
+F42,Logistic Regression,5,koi_sma,0.12442218798151002
+F42,Logistic Regression,5,koi_ldm_coeff1,0.009748389130130186
+F42,Logistic Regression,5,koi_ldm_coeff2,0.00921697716767056
+F42,Logistic Regression,5,koi_prad,0.11200973525703876
+F42,Logistic Regression,5,koi_teq,0.013516423868889205
+F42,Logistic Regression,5,koi_insol,0.02941763552318255
+F42,Logistic Regression,5,koi_model_snr,0.013417495447541717
+F42,Logistic Regression,5,koi_num_transits,0.011833765233225945
+F42,Logistic Regression,5,koi_max_sngle_ev,0.033889550357192835
+F42,Logistic Regression,5,koi_max_mult_ev,0.002674569267404436
+F42,Logistic Regression,5,koi_steff,0.00445440537890458
+F42,Logistic Regression,5,koi_slogg,0.01776509315030117
+F42,Logistic Regression,5,koi_srad,0.10489914553859084
+F42,Logistic Regression,5,koi_kepmag,8.141896624174194e-05
+F42,Logistic Regression,5,koi_smet,0.01357945790726991
+F42,Logistic Regression,5,koi_srho,0.017684549656814652
+F42,Logistic Regression,5,koi_smass,0.007846862305645064
+F42,Logistic Regression,5,koi_gmag,0.04094323434654708
+F42,Logistic Regression,5,koi_rmag,0.0
+F42,Logistic Regression,5,koi_imag,0.023084465611430138
+F42,Logistic Regression,5,koi_zmag,0.004466661997478649
+F42,Logistic Regression,5,koi_jmag,0.0
+F42,Logistic Regression,5,koi_hmag,0.00433096372040902
+F42,Logistic Regression,5,koi_kmag,0.014862900966521897
+F42,Logistic Regression,5,koi_fwm_stat_sig,0.008956961759350013
+F42,Logistic Regression,5,koi_fwm_srao,0.00022061913433251145
+F42,Logistic Regression,5,koi_fwm_sdeco,-1.0505673063532228e-05
+F42,Logistic Regression,5,koi_fwm_prao,-9.455105757112392e-05
+F42,Logistic Regression,5,koi_fwm_pdeco,0.0006364686930942831
+F42,Logistic Regression,5,koi_dicco_mra,4.0271746743236746e-05
+F42,Logistic Regression,5,koi_dicco_mdec,-0.00012694354951681142
+F42,Logistic Regression,5,koi_dicco_msky,0.004085831348928393
+F42,Logistic Regression,5,koi_dikco_mra,0.0006881215856562317
+F42,Logistic Regression,5,koi_dikco_mdec,0.000583940327776955
+F42,Logistic Regression,5,koi_dikco_msky,0.08245552598403136
+F42,Logistic Regression,6,koi_period,0.005129394873231519
+F42,Logistic Regression,6,koi_impact,0.0009297520661156744
+F42,Logistic Regression,6,koi_duration,0.0143743871690712
+F42,Logistic Regression,6,koi_depth,0.07991402857543073
+F42,Logistic Regression,6,koi_ror,0.2691544684129429
+F42,Logistic Regression,6,koi_dor,0.08274355652052112
+F42,Logistic Regression,6,koi_incl,0.011512466732035275
+F42,Logistic Regression,6,koi_sma,0.12066115702479337
+F42,Logistic Regression,6,koi_ldm_coeff1,0.019168475977027553
+F42,Logistic Regression,6,koi_ldm_coeff2,0.011636783863286126
+F42,Logistic Regression,6,koi_prad,0.11592747583695188
+F42,Logistic Regression,6,koi_teq,0.015141301302703414
+F42,Logistic Regression,6,koi_insol,0.0185407620114862
+F42,Logistic Regression,6,koi_model_snr,0.012239109118924207
+F42,Logistic Regression,6,koi_num_transits,0.0162978008124387
+F42,Logistic Regression,6,koi_max_sngle_ev,0.04067709062893963
+F42,Logistic Regression,6,koi_max_mult_ev,0.005408670682168304
+F42,Logistic Regression,6,koi_steff,0.0056003992155763795
+F42,Logistic Regression,6,koi_slogg,0.03158880795629637
+F42,Logistic Regression,6,koi_srad,0.10771116402857539
+F42,Logistic Regression,6,koi_kepmag,0.0022937386188541355
+F42,Logistic Regression,6,koi_smet,0.013926145118363853
+F42,Logistic Regression,6,koi_srho,0.020152507353971116
+F42,Logistic Regression,6,koi_smass,0.0064189662417705184
+F42,Logistic Regression,6,koi_gmag,0.04005112760890874
+F42,Logistic Regression,6,koi_rmag,-0.00018297380585523547
+F42,Logistic Regression,6,koi_imag,0.017773847877854056
+F42,Logistic Regression,6,koi_zmag,0.007419631601064536
+F42,Logistic Regression,6,koi_jmag,0.00042460428631458936
+F42,Logistic Regression,6,koi_hmag,0.005303613951533781
+F42,Logistic Regression,6,koi_kmag,0.027142281832189384
+F42,Logistic Regression,6,koi_fwm_stat_sig,0.005504972685250009
+F42,Logistic Regression,6,koi_fwm_srao,0.00026176635383101665
+F42,Logistic Regression,6,koi_fwm_sdeco,0.00010505673063454513
+F42,Logistic Regression,6,koi_fwm_prao,-3.9396273987990506e-05
+F42,Logistic Regression,6,koi_fwm_pdeco,0.0016590208712703892
+F42,Logistic Regression,6,koi_dicco_mra,-0.0001733436055470161
+F42,Logistic Regression,6,koi_dicco_mdec,-0.00028978148200033973
+F42,Logistic Regression,6,koi_dicco_msky,0.004050812438716855
+F42,Logistic Regression,6,koi_dikco_mra,0.00010418125787921006
+F42,Logistic Regression,6,koi_dikco_mdec,7.353971144419269e-05
+F42,Logistic Regression,6,koi_dikco_msky,0.08462494747163465
+F42,Logistic Regression,7,koi_period,0.008115632441518406
+F42,Logistic Regression,7,koi_impact,-0.00010855862165566332
+F42,Logistic Regression,7,koi_duration,0.008802003081664145
+F42,Logistic Regression,7,koi_depth,0.08560897884857818
+F42,Logistic Regression,7,koi_ror,0.28143910211514217
+F42,Logistic Regression,7,koi_dor,0.09749614791987675
+F42,Logistic Regression,7,koi_incl,0.013642491945650592
+F42,Logistic Regression,7,koi_sma,0.13345794228883598
+F42,Logistic Regression,7,koi_ldm_coeff1,0.007850364196666182
+F42,Logistic Regression,7,koi_ldm_coeff2,0.008387904468412866
+F42,Logistic Regression,7,koi_prad,0.11492505953214735
+F42,Logistic Regression,7,koi_teq,0.017384262501750937
+F42,Logistic Regression,7,koi_insol,0.0364827006583555
+F42,Logistic Regression,7,koi_model_snr,0.015217467432413501
+F42,Logistic Regression,7,koi_num_transits,0.00914518840173697
+F42,Logistic Regression,7,koi_max_sngle_ev,0.03126926040061635
+F42,Logistic Regression,7,koi_max_mult_ev,0.009425339683429023
+F42,Logistic Regression,7,koi_steff,0.00469953775038523
+F42,Logistic Regression,7,koi_slogg,0.04904748564224681
+F42,Logistic Regression,7,koi_srad,0.1456410211514218
+F42,Logistic Regression,7,koi_kepmag,0.003313664378764547
+F42,Logistic Regression,7,koi_smet,0.011260330578512412
+F42,Logistic Regression,7,koi_srho,0.019888114581874207
+F42,Logistic Regression,7,koi_smass,0.0038958537610308762
+F42,Logistic Regression,7,koi_gmag,0.0646098893402437
+F42,Logistic Regression,7,koi_rmag,0.0
+F42,Logistic Regression,7,koi_imag,0.018055750105056712
+F42,Logistic Regression,7,koi_zmag,0.0016371340523882339
+F42,Logistic Regression,7,koi_jmag,0.0005524233085866248
+F42,Logistic Regression,7,koi_hmag,0.00711496708222441
+F42,Logistic Regression,7,koi_kmag,0.016672503151701944
+F42,Logistic Regression,7,koi_fwm_stat_sig,0.002443444460008393
+F42,Logistic Regression,7,koi_fwm_srao,0.0012711864406779849
+F42,Logistic Regression,7,koi_fwm_sdeco,-1.4883036839896669e-05
+F42,Logistic Regression,7,koi_fwm_prao,5.2528365317217055e-06
+F42,Logistic Regression,7,koi_fwm_pdeco,0.004893017229303842
+F42,Logistic Regression,7,koi_dicco_mra,-0.00016021151421772296
+F42,Logistic Regression,7,koi_dicco_mdec,-2.7139655413921383e-05
+F42,Logistic Regression,7,koi_dicco_msky,0.003225241630480391
+F42,Logistic Regression,7,koi_dikco_mra,-0.0006355932203389702
+F42,Logistic Regression,7,koi_dikco_mdec,-0.0006872461129010076
+F42,Logistic Regression,7,koi_dikco_msky,0.07844235887379188
+F42,Logistic Regression,8,koi_period,0.0068785894382966005
+F42,Logistic Regression,8,koi_impact,0.00010067936685806967
+F42,Logistic Regression,8,koi_duration,0.010999439697436619
+F42,Logistic Regression,8,koi_depth,0.09183884297520654
+F42,Logistic Regression,8,koi_ror,0.30652927580893674
+F42,Logistic Regression,8,koi_dor,0.10146729233786236
+F42,Logistic Regression,8,koi_incl,0.00965821543633556
+F42,Logistic Regression,8,koi_sma,0.11927265723490674
+F42,Logistic Regression,8,koi_ldm_coeff1,0.014869029275808864
+F42,Logistic Regression,8,koi_ldm_coeff2,0.0063314189662417196
+F42,Logistic Regression,8,koi_prad,0.10815940607928276
+F42,Logistic Regression,8,koi_teq,0.013037540271746684
+F42,Logistic Regression,8,koi_insol,0.02628344305925192
+F42,Logistic Regression,8,koi_model_snr,0.011215681467992723
+F42,Logistic Regression,8,koi_num_transits,0.010773567726572342
+F42,Logistic Regression,8,koi_max_sngle_ev,0.0416190993136293
+F42,Logistic Regression,8,koi_max_mult_ev,0.008715331278890525
+F42,Logistic Regression,8,koi_steff,0.004824730354391326
+F42,Logistic Regression,8,koi_slogg,0.01832364476817474
+F42,Logistic Regression,8,koi_srad,0.0733252206191342
+F42,Logistic Regression,8,koi_kepmag,0.0
+F42,Logistic Regression,8,koi_smet,0.01251225661857398
+F42,Logistic Regression,8,koi_srho,0.019831208852780426
+F42,Logistic Regression,8,koi_smass,0.008683814259700218
+F42,Logistic Regression,8,koi_gmag,0.0521799271606667
+F42,Logistic Regression,8,koi_rmag,-2.626418265938568e-06
+F42,Logistic Regression,8,koi_imag,0.020604251295699604
+F42,Logistic Regression,8,koi_zmag,0.0046023602745481895
+F42,Logistic Regression,8,koi_jmag,0.00029853620955309077
+F42,Logistic Regression,8,koi_hmag,0.005808761731334866
+F42,Logistic Regression,8,koi_kmag,0.0027594901246672963
+F42,Logistic Regression,8,koi_fwm_stat_sig,0.0038704650511275362
+F42,Logistic Regression,8,koi_fwm_srao,0.0006382196386047311
+F42,Logistic Regression,8,koi_fwm_sdeco,-5.515478358317782e-05
+F42,Logistic Regression,8,koi_fwm_prao,0.00018209833309985602
+F42,Logistic Regression,8,koi_fwm_pdeco,0.0026885768314889756
+F42,Logistic Regression,8,koi_dicco_mra,-7.616612971008684e-05
+F42,Logistic Regression,8,koi_dicco_mdec,-4.4408920985006264e-17
+F42,Logistic Regression,8,koi_dicco_msky,0.004755568006723587
+F42,Logistic Regression,8,koi_dikco_mra,-8.842274828413377e-05
+F42,Logistic Regression,8,koi_dikco_mdec,1.0505673063421205e-05
+F42,Logistic Regression,8,koi_dikco_msky,0.08426600364196665
+F42,Logistic Regression,9,koi_period,0.005145632764314257
+F42,Logistic Regression,9,koi_impact,-0.00047000856149432836
+F42,Logistic Regression,9,koi_duration,0.009594115283140825
+F42,Logistic Regression,9,koi_depth,0.07967693463561223
+F42,Logistic Regression,9,koi_ror,0.2911074030716544
+F42,Logistic Regression,9,koi_dor,0.07706480526968695
+F42,Logistic Regression,9,koi_incl,0.011311655862876236
+F42,Logistic Regression,9,koi_sma,0.11798088515367003
+F42,Logistic Regression,9,koi_ldm_coeff1,0.013939510422308787
+F42,Logistic Regression,9,koi_ldm_coeff2,0.005594674401132149
+F42,Logistic Regression,9,koi_prad,0.11595146156937422
+F42,Logistic Regression,9,koi_teq,0.02110583055230373
+F42,Logistic Regression,9,koi_insol,0.01788041863959595
+F42,Logistic Regression,9,koi_model_snr,0.012064717907500855
+F42,Logistic Regression,9,koi_num_transits,0.01229185959149437
+F42,Logistic Regression,9,koi_max_sngle_ev,0.037732601820627855
+F42,Logistic Regression,9,koi_max_mult_ev,0.006627295441441095
+F42,Logistic Regression,9,koi_steff,0.003022731640836529
+F42,Logistic Regression,9,koi_slogg,0.036024671081369045
+F42,Logistic Regression,9,koi_srad,0.11073943354358493
+F42,Logistic Regression,9,koi_kepmag,0.00018083972533322612
+F42,Logistic Regression,9,koi_smet,0.015201894012195693
+F42,Logistic Regression,9,koi_srho,0.016852165708594647
+F42,Logistic Regression,9,koi_smass,0.0036211626159732948
+F42,Logistic Regression,9,koi_gmag,0.041708454912375584
+F42,Logistic Regression,9,koi_rmag,0.0
+F42,Logistic Regression,9,koi_imag,0.017669002149109693
+F42,Logistic Regression,9,koi_zmag,0.0020320444498802106
+F42,Logistic Regression,9,koi_jmag,0.0014178882812363014
+F42,Logistic Regression,9,koi_hmag,0.0
+F42,Logistic Regression,9,koi_kmag,0.007146226827180069
+F42,Logistic Regression,9,koi_fwm_stat_sig,0.006531197036674596
+F42,Logistic Regression,9,koi_fwm_srao,0.00038089913161980514
+F42,Logistic Regression,9,koi_fwm_sdeco,4.804920238317134e-05
+F42,Logistic Regression,9,koi_fwm_prao,3.1450387014508865e-05
+F42,Logistic Regression,9,koi_fwm_pdeco,0.0033284992923662713
+F42,Logistic Regression,9,koi_dicco_mra,0.00010920273268917313
+F42,Logistic Regression,9,koi_dicco_mdec,6.814250519802112e-05
+F42,Logistic Regression,9,koi_dicco_msky,0.0023264550172102496
+F42,Logistic Regression,9,koi_dikco_mra,0.00038351999720436235
+F42,Logistic Regression,9,koi_dikco_mdec,0.0007189907920255534
+F42,Logistic Regression,9,koi_dikco_msky,0.07305313368161725
+F42,Logistic Regression,10,koi_period,0.0037179537685098516
+F42,Logistic Regression,10,koi_impact,-0.0002687571949452572
+F42,Logistic Regression,10,koi_duration,0.008331473043303195
+F42,Logistic Regression,10,koi_depth,0.09878183831672202
+F42,Logistic Regression,10,koi_ror,0.30938505377332476
+F42,Logistic Regression,10,koi_dor,0.07444136584682592
+F42,Logistic Regression,10,koi_incl,0.012846944090624613
+F42,Logistic Regression,10,koi_sma,0.12153953225742913
+F42,Logistic Regression,10,koi_ldm_coeff1,0.009104478265246695
+F42,Logistic Regression,10,koi_ldm_coeff2,0.007765944874135
+F42,Logistic Regression,10,koi_prad,0.10437671529683668
+F42,Logistic Regression,10,koi_teq,0.006831860421344782
+F42,Logistic Regression,10,koi_insol,0.018958325126171394
+F42,Logistic Regression,10,koi_model_snr,0.01063648181949497
+F42,Logistic Regression,10,koi_num_transits,0.008580970764995
+F42,Logistic Regression,10,koi_max_sngle_ev,0.05226583325673313
+F42,Logistic Regression,10,koi_max_mult_ev,0.001574899653767181
+F42,Logistic Regression,10,koi_steff,0.007185534384725578
+F42,Logistic Regression,10,koi_slogg,0.04733715896506589
+F42,Logistic Regression,10,koi_srad,0.11574855882237076
+F42,Logistic Regression,10,koi_kepmag,0.00043246271759924684
+F42,Logistic Regression,10,koi_smet,0.01774497831120685
+F42,Logistic Regression,10,koi_srho,0.026264668934031853
+F42,Logistic Regression,10,koi_smass,0.0034623280326010696
+F42,Logistic Regression,10,koi_gmag,0.05953803527109891
+F42,Logistic Regression,10,koi_rmag,5.952928096506493e-05
+F42,Logistic Regression,10,koi_imag,0.017827268787835006
+F42,Logistic Regression,10,koi_zmag,0.0011258037547218658
+F42,Logistic Regression,10,koi_jmag,0.0
+F42,Logistic Regression,10,koi_hmag,0.005102884981550293
+F42,Logistic Regression,10,koi_kmag,0.006128014216993005
+F42,Logistic Regression,10,koi_fwm_stat_sig,0.00571918812565928
+F42,Logistic Regression,10,koi_fwm_srao,0.0004307118563944279
+F42,Logistic Regression,10,koi_fwm_sdeco,0.00013394088217149046
+F42,Logistic Regression,10,koi_fwm_prao,1.575775084372566e-05
+F42,Logistic Regression,10,koi_fwm_pdeco,0.0024013061424588145
+F42,Logistic Regression,10,koi_dicco_mra,-6.04047115674522e-05
+F42,Logistic Regression,10,koi_dicco_mdec,-2.188576506068074e-05
+F42,Logistic Regression,10,koi_dicco_msky,0.0013919346578598502
+F42,Logistic Regression,10,koi_dikco_mra,0.00012168485373742488
+F42,Logistic Regression,10,koi_dikco_mdec,0.001063648181949528
+F42,Logistic Regression,10,koi_dikco_msky,0.07347313960054105
+F42,Random Forest,1,koi_period,0.0033778589275417882
+F42,Random Forest,1,koi_impact,0.00026820191148464457
+F42,Random Forest,1,koi_duration,0.0040662729544143515
+F42,Random Forest,1,koi_depth,0.0015830028130623618
+F42,Random Forest,1,koi_ror,0.017288976639351382
+F42,Random Forest,1,koi_dor,0.022615012318068218
+F42,Random Forest,1,koi_incl,0.000640364824489259
+F42,Random Forest,1,koi_sma,0.0019826848147047826
+F42,Random Forest,1,koi_ldm_coeff1,-3.494487446142891e-06
+F42,Random Forest,1,koi_ldm_coeff2,-0.00011706532944284475
+F42,Random Forest,1,koi_prad,0.053803749585029606
+F42,Random Forest,1,koi_teq,0.0008067897891076648
+F42,Random Forest,1,koi_insol,0.0016542029947756109
+F42,Random Forest,1,koi_model_snr,0.004143151678227608
+F42,Random Forest,1,koi_num_transits,0.0017136092813585524
+F42,Random Forest,1,koi_max_sngle_ev,0.0014323030419513215
+F42,Random Forest,1,koi_max_mult_ev,0.0028196145580347
+F42,Random Forest,1,koi_steff,0.0008753691052364454
+F42,Random Forest,1,koi_slogg,4.5865147729351466e-05
+F42,Random Forest,1,koi_srad,0.00024985585239281074
+F42,Random Forest,1,koi_kepmag,-0.00014807890552661628
+F42,Random Forest,1,koi_smet,0.0014807890552653192
+F42,Random Forest,1,koi_srho,0.0027842328726433553
+F42,Random Forest,1,koi_smass,-3.974979469898443e-05
+F42,Random Forest,1,koi_gmag,-0.00020224346094042112
+F42,Random Forest,1,koi_rmag,0.00016991945206425995
+F42,Random Forest,1,koi_imag,0.00013016965736543096
+F42,Random Forest,1,koi_zmag,9.566159383562755e-05
+F42,Random Forest,1,koi_jmag,8.081002218998101e-05
+F42,Random Forest,1,koi_hmag,0.00017603480509484904
+F42,Random Forest,1,koi_kmag,7.731553474381592e-05
+F42,Random Forest,1,koi_fwm_stat_sig,0.005858071392378439
+F42,Random Forest,1,koi_fwm_srao,-0.00016991945206434877
+F42,Random Forest,1,koi_fwm_sdeco,0.0006739992661575211
+F42,Random Forest,1,koi_fwm_prao,0.00027562769730749004
+F42,Random Forest,1,koi_fwm_pdeco,-0.0002607761256618213
+F42,Random Forest,1,koi_dicco_mra,0.0003891985393042363
+F42,Random Forest,1,koi_dicco_mdec,0.00021272692327851673
+F42,Random Forest,1,koi_dicco_msky,0.001966085999336009
+F42,Random Forest,1,koi_dikco_mra,0.001088532839445633
+F42,Random Forest,1,koi_dikco_mdec,6.68320724056759e-05
+F42,Random Forest,1,koi_dikco_msky,0.03393933569793646
+F42,Random Forest,2,koi_period,0.0031284398860796925
+F42,Random Forest,2,koi_impact,0.0005232994950466141
+F42,Random Forest,2,koi_duration,0.0032856918211522147
+F42,Random Forest,2,koi_depth,0.0016214421749690456
+F42,Random Forest,2,koi_ror,0.01782538046232076
+F42,Random Forest,2,koi_dor,0.017648908846294976
+F42,Random Forest,2,koi_incl,0.000732095119948295
+F42,Random Forest,2,koi_sma,0.001105131654814584
+F42,Random Forest,2,koi_ldm_coeff1,-8.299407684373428e-05
+F42,Random Forest,2,koi_ldm_coeff2,-0.00013628501039608665
+F42,Random Forest,2,koi_prad,0.04982614924955884
+F42,Random Forest,2,koi_teq,0.0011697796725665954
+F42,Random Forest,2,koi_insol,0.0013680918351301364
+F42,Random Forest,2,koi_model_snr,0.003366938654272911
+F42,Random Forest,2,koi_num_transits,0.0012920867331784435
+F42,Random Forest,2,koi_max_sngle_ev,0.0015332063669561524
+F42,Random Forest,2,koi_max_mult_ev,0.0023133506892876856
+F42,Random Forest,2,koi_steff,0.000799364003284797
+F42,Random Forest,2,koi_slogg,0.00032673457620606693
+F42,Random Forest,2,koi_srad,0.0004979644610626721
+F42,Random Forest,2,koi_kepmag,-0.00010396100152008093
+F42,Random Forest,2,koi_smet,0.001315674523439303
+F42,Random Forest,2,koi_srho,0.0011164887390143318
+F42,Random Forest,2,koi_smass,0.00031275662642185067
+F42,Random Forest,2,koi_gmag,-7.600510195164834e-05
+F42,Random Forest,2,koi_rmag,-4.892282424473482e-05
+F42,Random Forest,2,koi_imag,0.00017210350671816865
+F42,Random Forest,2,koi_zmag,0.00018083972533329274
+F42,Random Forest,2,koi_jmag,5.853266472142238e-05
+F42,Random Forest,2,koi_hmag,4.804920238326016e-05
+F42,Random Forest,2,koi_kmag,2.2204460492503132e-17
+F42,Random Forest,2,koi_fwm_stat_sig,0.0050739957716702255
+F42,Random Forest,2,koi_fwm_srao,0.0006386175807663541
+F42,Random Forest,2,koi_fwm_sdeco,0.0009339017699579122
+F42,Random Forest,2,koi_fwm_prao,-8.474132056677242e-05
+F42,Random Forest,2,koi_fwm_pdeco,3.2324008876094545e-05
+F42,Random Forest,2,koi_dicco_mra,0.0008849789457131996
+F42,Random Forest,2,koi_dicco_mdec,0.0004944699736166624
+F42,Random Forest,2,koi_dicco_msky,0.0029449792951619313
+F42,Random Forest,2,koi_dikco_mra,0.0017201614453200343
+F42,Random Forest,2,koi_dikco_mdec,0.0011444446385826313
+F42,Random Forest,2,koi_dikco_msky,0.04418604651162794
+F42,Random Forest,3,koi_period,0.0015279646357869935
+F42,Random Forest,3,koi_impact,0.0008334352558838187
+F42,Random Forest,3,koi_duration,0.003352960704488606
+F42,Random Forest,3,koi_depth,0.0017708315132877184
+F42,Random Forest,3,koi_ror,0.007009068194922441
+F42,Random Forest,3,koi_dor,0.009888525850470797
+F42,Random Forest,3,koi_incl,0.0008334352558837743
+F42,Random Forest,3,koi_sma,0.0004289483340030431
+F42,Random Forest,3,koi_ldm_coeff1,-7.687872381327843e-05
+F42,Random Forest,3,koi_ldm_coeff2,-0.0001354113885346564
+F42,Random Forest,3,koi_prad,0.01902049516887101
+F42,Random Forest,3,koi_teq,-0.00018346059091793875
+F42,Random Forest,3,koi_insol,0.00027606450823813855
+F42,Random Forest,3,koi_model_snr,0.0023124770674260555
+F42,Random Forest,3,koi_num_transits,0.0006019254625827308
+F42,Random Forest,3,koi_max_sngle_ev,0.0020669893243407955
+F42,Random Forest,3,koi_max_mult_ev,0.00253262977652744
+F42,Random Forest,3,koi_steff,-0.00017472437230272586
+F42,Random Forest,3,koi_slogg,0.00051893138573893
+F42,Random Forest,3,koi_srad,0.0006027990844442277
+F42,Random Forest,3,koi_kepmag,-0.00021054286862478566
+F42,Random Forest,3,koi_smet,0.000950500585326619
+F42,Random Forest,3,koi_srho,0.002134258207677364
+F42,Random Forest,3,koi_smass,1.747243722949321e-06
+F42,Random Forest,3,koi_gmag,-0.0004132231404959441
+F42,Random Forest,3,koi_rmag,-0.000209669246763311
+F42,Random Forest,3,koi_imag,-5.4164555413915846e-05
+F42,Random Forest,3,koi_zmag,-0.00014676847273435988
+F42,Random Forest,3,koi_jmag,-0.00023063617143961323
+F42,Random Forest,3,koi_hmag,-0.00032411371062157635
+F42,Random Forest,3,koi_kmag,-0.00035905858508205045
+F42,Random Forest,3,koi_fwm_stat_sig,0.003208813097338914
+F42,Random Forest,3,koi_fwm_srao,0.0007364632292557571
+F42,Random Forest,3,koi_fwm_sdeco,-6.115353030722304e-06
+F42,Random Forest,3,koi_fwm_prao,0.00017734523788710544
+F42,Random Forest,3,koi_fwm_pdeco,0.00012580154805783562
+F42,Random Forest,3,koi_dicco_mra,0.0004123495186342474
+F42,Random Forest,3,koi_dicco_mdec,0.00024548774308514877
+F42,Random Forest,3,koi_dicco_msky,0.005413834675798812
+F42,Random Forest,3,koi_dikco_mra,0.0006246396309820934
+F42,Random Forest,3,koi_dikco_mdec,0.0001013401359354793
+F42,Random Forest,3,koi_dikco_msky,0.016144532000768687
+F42,Random Forest,4,koi_period,0.0015355792127748735
+F42,Random Forest,4,koi_impact,-0.0003068532007283853
+F42,Random Forest,4,koi_duration,0.0033854531446981364
+F42,Random Forest,4,koi_depth,0.0011906429471914225
+F42,Random Forest,4,koi_ror,0.01461076481299901
+F42,Random Forest,4,koi_dor,0.011230126768454918
+F42,Random Forest,4,koi_incl,-0.0008921067376384207
+F42,Random Forest,4,koi_sma,1.6633982350477972e-05
+F42,Random Forest,4,koi_ldm_coeff1,-0.000376891021151482
+F42,Random Forest,4,koi_ldm_coeff2,-0.00010680767614517084
+F42,Random Forest,4,koi_prad,0.05433227692954192
+F42,Random Forest,4,koi_teq,-9.805294859233094e-05
+F42,Random Forest,4,koi_insol,-1.794719148346946e-05
+F42,Random Forest,4,koi_model_snr,0.004636065975626868
+F42,Random Forest,4,koi_num_transits,-0.00045349488723915864
+F42,Random Forest,4,koi_max_sngle_ev,0.0003838948031937406
+F42,Random Forest,4,koi_max_mult_ev,0.0005296610169491123
+F42,Random Forest,4,koi_steff,-0.00022981159826314103
+F42,Random Forest,4,koi_slogg,-5.6467992716080495e-05
+F42,Random Forest,4,koi_srad,5.865667460425161e-05
+F42,Random Forest,4,koi_kepmag,0.0003799551757948993
+F42,Random Forest,4,koi_smet,-0.00017772096932344716
+F42,Random Forest,4,koi_srho,0.0011473070458047018
+F42,Random Forest,4,koi_smass,-0.0002998494186861489
+F42,Random Forest,4,koi_gmag,-7.39774478218047e-05
+F42,Random Forest,4,koi_rmag,0.00016371340523879674
+F42,Random Forest,4,koi_imag,-2.5826446281040917e-05
+F42,Random Forest,4,koi_zmag,-4.333590138678733e-05
+F42,Random Forest,4,koi_jmag,-0.00010111710323574829
+F42,Random Forest,4,koi_hmag,-0.00013132091329319805
+F42,Random Forest,4,koi_kmag,8.57963300181952e-05
+F42,Random Forest,4,koi_fwm_stat_sig,0.006349803894102779
+F42,Random Forest,4,koi_fwm_srao,-0.00013219638604851093
+F42,Random Forest,4,koi_fwm_sdeco,-0.0004302948592240119
+F42,Random Forest,4,koi_fwm_prao,0.0002490719988792911
+F42,Random Forest,4,koi_fwm_pdeco,-0.00018384927861050392
+F42,Random Forest,4,koi_dicco_mra,0.000589630900686311
+F42,Random Forest,4,koi_dicco_mdec,0.0005187176075080125
+F42,Random Forest,4,koi_dicco_msky,0.004957802213195106
+F42,Random Forest,4,koi_dikco_mra,0.0005743101274687578
+F42,Random Forest,4,koi_dikco_mdec,0.0016940397814819929
+F42,Random Forest,4,koi_dikco_msky,0.0441496533127889
+F42,Random Forest,5,koi_period,0.0012978883597141832
+F42,Random Forest,5,koi_impact,0.001278190222720199
+F42,Random Forest,5,koi_duration,0.0016712774898444804
+F42,Random Forest,5,koi_depth,0.003251505813139022
+F42,Random Forest,5,koi_ror,0.006672853340803986
+F42,Random Forest,5,koi_dor,0.009594305925199564
+F42,Random Forest,5,koi_incl,0.0009787785404117733
+F42,Random Forest,5,koi_sma,0.0013289676425268793
+F42,Random Forest,5,koi_ldm_coeff1,9.280011206040939e-05
+F42,Random Forest,5,koi_ldm_coeff2,-0.0003423098473176012
+F42,Random Forest,5,koi_prad,0.021614109118924186
+F42,Random Forest,5,koi_teq,0.000667985712284569
+F42,Random Forest,5,koi_insol,0.0004928911612269715
+F42,Random Forest,5,koi_model_snr,0.0027542372881355303
+F42,Random Forest,5,koi_num_transits,0.0008255708082364199
+F42,Random Forest,5,koi_max_sngle_ev,0.0031954755568005754
+F42,Random Forest,5,koi_max_mult_ev,0.001534266003641882
+F42,Random Forest,5,koi_steff,0.0005401666900125112
+F42,Random Forest,5,koi_slogg,-0.00014489074100016986
+F42,Random Forest,5,koi_srad,0.0004819477517859161
+F42,Random Forest,5,koi_kepmag,-9.5864266704071e-05
+F42,Random Forest,5,koi_smet,0.001611745342484827
+F42,Random Forest,5,koi_srho,0.001008544614091522
+F42,Random Forest,5,koi_smass,-0.00039002311248081956
+F42,Random Forest,5,koi_gmag,-0.00023068707101838725
+F42,Random Forest,5,koi_rmag,2.5826446280952097e-05
+F42,Random Forest,5,koi_imag,4.640005603018249e-05
+F42,Random Forest,5,koi_zmag,0.00018603796049865284
+F42,Random Forest,5,koi_jmag,-0.00041716276789476313
+F42,Random Forest,5,koi_hmag,0.00026264182658632953
+F42,Random Forest,5,koi_kmag,0.00019041532427499508
+F42,Random Forest,5,koi_fwm_stat_sig,0.003852080123266477
+F42,Random Forest,5,koi_fwm_srao,0.001325903487883373
+F42,Random Forest,5,koi_fwm_sdeco,0.0015837302143156596
+F42,Random Forest,5,koi_fwm_prao,0.0012830053228742645
+F42,Random Forest,5,koi_fwm_pdeco,0.0006833064855020776
+F42,Random Forest,5,koi_dicco_mra,0.0017614511836391068
+F42,Random Forest,5,koi_dicco_mdec,0.0011560617733575862
+F42,Random Forest,5,koi_dicco_msky,0.00399828407339955
+F42,Random Forest,5,koi_dikco_mra,0.002744169351449677
+F42,Random Forest,5,koi_dikco_mdec,0.0023751575850958994
+F42,Random Forest,5,koi_dikco_msky,0.015774268104776536
+F42,Random Forest,6,koi_period,0.0013968167810618271
+F42,Random Forest,6,koi_impact,0.0006749894943269607
+F42,Random Forest,6,koi_duration,0.0032681397954895885
+F42,Random Forest,6,koi_depth,0.003251943549516789
+F42,Random Forest,6,koi_ror,0.00703529906149325
+F42,Random Forest,6,koi_dor,0.00874947471634684
+F42,Random Forest,6,koi_incl,0.0011691938646869239
+F42,Random Forest,6,koi_sma,0.0009341294298921499
+F42,Random Forest,6,koi_ldm_coeff1,0.0003817061213055251
+F42,Random Forest,6,koi_ldm_coeff2,-6.741140215715813e-05
+F42,Random Forest,6,koi_prad,0.015053754027174682
+F42,Random Forest,6,koi_teq,0.0005524233085866693
+F42,Random Forest,6,koi_insol,0.0002762116542933235
+F42,Random Forest,6,koi_model_snr,0.003771098893402436
+F42,Random Forest,6,koi_num_transits,0.00118932973805852
+F42,Random Forest,6,koi_max_sngle_ev,0.00366297800812434
+F42,Random Forest,6,koi_max_mult_ev,0.002503852080123248
+F42,Random Forest,6,koi_steff,0.00038608348508197834
+F42,Random Forest,6,koi_slogg,6.303403838077148e-05
+F42,Random Forest,6,koi_srad,0.00040403067656535896
+F42,Random Forest,6,koi_kepmag,5.2528365316995005e-06
+F42,Random Forest,6,koi_smet,0.001871760750805418
+F42,Random Forest,6,koi_srho,0.001738688892001705
+F42,Random Forest,6,koi_smass,0.0004460533688191992
+F42,Random Forest,6,koi_gmag,0.00023418896203952766
+F42,Random Forest,6,koi_rmag,0.00013657374982500858
+F42,Random Forest,6,koi_imag,0.00010067936685811407
+F42,Random Forest,6,koi_zmag,-0.00027927580893680746
+F42,Random Forest,6,koi_jmag,-0.0001921662697856652
+F42,Random Forest,6,koi_hmag,-0.0002512606807676621
+F42,Random Forest,6,koi_kmag,0.00013613601344730775
+F42,Random Forest,6,koi_fwm_stat_sig,0.0034677475836952356
+F42,Random Forest,6,koi_fwm_srao,0.0008881671102394905
+F42,Random Forest,6,koi_fwm_sdeco,0.0013889375262641668
+F42,Random Forest,6,koi_fwm_prao,0.0006145818742121056
+F42,Random Forest,6,koi_fwm_pdeco,0.0006255252836532055
+F42,Random Forest,6,koi_dicco_mra,0.0004162872951394503
+F42,Random Forest,6,koi_dicco_mdec,0.0010855862165569884
+F42,Random Forest,6,koi_dicco_msky,0.004605424429191829
+F42,Random Forest,6,koi_dikco_mra,0.0016822208992856914
+F42,Random Forest,6,koi_dikco_mdec,0.0020328477377784316
+F42,Random Forest,6,koi_dikco_msky,0.020084220479058668
+F42,Random Forest,7,koi_period,0.0011958957837231222
+F42,Random Forest,7,koi_impact,0.0006320913293177633
+F42,Random Forest,7,koi_duration,0.0024767124247092377
+F42,Random Forest,7,koi_depth,0.0010593220338982468
+F42,Random Forest,7,koi_ror,0.012741630480459376
+F42,Random Forest,7,koi_dor,0.01631618574029965
+F42,Random Forest,7,koi_incl,0.0011521221459587228
+F42,Random Forest,7,koi_sma,0.0005900686370639674
+F42,Random Forest,7,koi_ldm_coeff1,0.0001820983330998116
+F42,Random Forest,7,koi_ldm_coeff2,0.00014532847737773745
+F42,Random Forest,7,koi_prad,0.05143752626418261
+F42,Random Forest,7,koi_teq,0.0009603936125506917
+F42,Random Forest,7,koi_insol,0.0007712914974085328
+F42,Random Forest,7,koi_model_snr,0.004572594200868441
+F42,Random Forest,7,koi_num_transits,0.0022140705981229082
+F42,Random Forest,7,koi_max_sngle_ev,0.0012720619134331868
+F42,Random Forest,7,koi_max_mult_ev,0.0023270065835550692
+F42,Random Forest,7,koi_steff,0.0005025213615351687
+F42,Random Forest,7,koi_slogg,0.0004972685250034026
+F42,Random Forest,7,koi_srad,0.00045699677826018805
+F42,Random Forest,7,koi_kepmag,2.626418265783137e-06
+F42,Random Forest,7,koi_smet,0.0012326656394452407
+F42,Random Forest,7,koi_srho,0.001417390390810991
+F42,Random Forest,7,koi_smass,0.00016283793248343946
+F42,Random Forest,7,koi_gmag,-0.0002004832609609819
+F42,Random Forest,7,koi_rmag,-7.003782042325213e-06
+F42,Random Forest,7,koi_imag,-0.00015320773217544214
+F42,Random Forest,7,koi_zmag,7.353971144410387e-05
+F42,Random Forest,7,koi_jmag,0.0003212985011905367
+F42,Random Forest,7,koi_hmag,0.00040359294018768035
+F42,Random Forest,7,koi_kmag,-7.52906569548184e-05
+F42,Random Forest,7,koi_fwm_stat_sig,0.005364021571648658
+F42,Random Forest,7,koi_fwm_srao,0.00018997758789740526
+F42,Random Forest,7,koi_fwm_sdeco,0.0005252836531726146
+F42,Random Forest,7,koi_fwm_prao,0.00020048326096084869
+F42,Random Forest,7,koi_fwm_pdeco,-1.3132091329426388e-05
+F42,Random Forest,7,koi_dicco_mra,-0.0010085446140916555
+F42,Random Forest,7,koi_dicco_mdec,-0.0008395783723211369
+F42,Random Forest,7,koi_dicco_msky,0.0038074310127468093
+F42,Random Forest,7,koi_dikco_mra,-8.57963300182174e-05
+F42,Random Forest,7,koi_dikco_mdec,-0.001660771816781126
+F42,Random Forest,7,koi_dikco_msky,0.045118363916514845
+F42,Random Forest,8,koi_period,0.001957119344445979
+F42,Random Forest,8,koi_impact,-5.1215156184269975e-05
+F42,Random Forest,8,koi_duration,0.002295489564364739
+F42,Random Forest,8,koi_depth,0.0004189137134051446
+F42,Random Forest,8,koi_ror,0.006421154923658712
+F42,Random Forest,8,koi_dor,0.007040551898024905
+F42,Random Forest,8,koi_incl,0.0013578582434514263
+F42,Random Forest,8,koi_sma,0.0003908985852360214
+F42,Random Forest,8,koi_ldm_coeff1,-4.0709483120848766e-05
+F42,Random Forest,8,koi_ldm_coeff2,-0.0003348683288975973
+F42,Random Forest,8,koi_prad,0.012144995797730762
+F42,Random Forest,8,koi_teq,0.00018691343325387687
+F42,Random Forest,8,koi_insol,0.0009166199747863369
+F42,Random Forest,8,koi_model_snr,0.0015574660316570953
+F42,Random Forest,8,koi_num_transits,0.0009923483681188116
+F42,Random Forest,8,koi_max_sngle_ev,0.0006001365737497988
+F42,Random Forest,8,koi_max_mult_ev,0.0010566956156324192
+F42,Random Forest,8,koi_steff,6.697366577947949e-05
+F42,Random Forest,8,koi_slogg,-0.0005734346547135782
+F42,Random Forest,8,koi_srad,-0.0010067936685810518
+F42,Random Forest,8,koi_kepmag,-0.0005594270906289722
+F42,Random Forest,8,koi_smet,0.0002521361535228861
+F42,Random Forest,8,koi_srho,0.0019304174254096917
+F42,Random Forest,8,koi_smass,-0.0001694039781481971
+F42,Random Forest,8,koi_gmag,-0.00046706471494606383
+F42,Random Forest,8,koi_rmag,-0.000648287575290718
+F42,Random Forest,8,koi_imag,-0.0005948837372181214
+F42,Random Forest,8,koi_zmag,-0.0004784458607648201
+F42,Random Forest,8,koi_jmag,-0.0005778120184899871
+F42,Random Forest,8,koi_hmag,-0.0006679857122846133
+F42,Random Forest,8,koi_kmag,-0.0004635628239249456
+F42,Random Forest,8,koi_fwm_stat_sig,0.0022416479899145304
+F42,Random Forest,8,koi_fwm_srao,0.0006338422748283668
+F42,Random Forest,8,koi_fwm_sdeco,0.00027927580893676306
+F42,Random Forest,8,koi_fwm_prao,0.00021405308866784267
+F42,Random Forest,8,koi_fwm_pdeco,-1.0943409441166452e-05
+F42,Random Forest,8,koi_dicco_mra,0.00023550217117243032
+F42,Random Forest,8,koi_dicco_mdec,0.00022762291637481446
+F42,Random Forest,8,koi_dicco_msky,0.003982525563804451
+F42,Random Forest,8,koi_dikco_mra,0.0011494957276929174
+F42,Random Forest,8,koi_dikco_mdec,0.0006233366017649011
+F42,Random Forest,8,koi_dikco_msky,0.020519330438436744
+F42,Random Forest,9,koi_period,0.0022670487306274633
+F42,Random Forest,9,koi_impact,0.0007513148009016035
+F42,Random Forest,9,koi_duration,0.0023277654500026166
+F42,Random Forest,9,koi_depth,0.00039007216116575537
+F42,Random Forest,9,koi_ror,0.014191550329355462
+F42,Random Forest,9,koi_dor,0.013889277165271819
+F42,Random Forest,9,koi_incl,0.0004901018643090671
+F42,Random Forest,9,koi_sma,0.0007757762130238932
+F42,Random Forest,9,koi_ldm_coeff1,0.00044991525867941193
+F42,Random Forest,9,koi_ldm_coeff2,0.0001624936662415477
+F42,Random Forest,9,koi_prad,0.03681923016441566
+F42,Random Forest,9,koi_teq,0.0012820400817710631
+F42,Random Forest,9,koi_insol,0.000826009470060951
+F42,Random Forest,9,koi_model_snr,0.003548215190536963
+F42,Random Forest,9,koi_num_transits,0.0016808484615518982
+F42,Random Forest,9,koi_max_sngle_ev,0.0009413275557807576
+F42,Random Forest,9,koi_max_mult_ev,0.0019328883685985287
+F42,Random Forest,9,koi_steff,0.0002716963989306986
+F42,Random Forest,9,koi_slogg,0.000189575943948439
+F42,Random Forest,9,koi_srad,9.653521569725765e-05
+F42,Random Forest,9,koi_kepmag,0.00017122988485664958
+F42,Random Forest,9,koi_smet,0.0011584225883668475
+F42,Random Forest,9,koi_srho,0.0010077228172557851
+F42,Random Forest,9,koi_smass,0.0003529432320514392
+F42,Random Forest,9,koi_gmag,0.0002520399070466084
+F42,Random Forest,9,koi_rmag,0.0003057676515296981
+F42,Random Forest,9,koi_imag,0.0002765013191690535
+F42,Random Forest,9,koi_zmag,-1.1357084199681288e-05
+F42,Random Forest,9,koi_jmag,0.00016424090996454145
+F42,Random Forest,9,koi_hmag,0.00021665822165535255
+F42,Random Forest,9,koi_kmag,4.411790400642435e-05
+F42,Random Forest,9,koi_fwm_stat_sig,0.004021281428546542
+F42,Random Forest,9,koi_fwm_srao,0.001191183408173635
+F42,Random Forest,9,koi_fwm_sdeco,0.0006285709293590181
+F42,Random Forest,9,koi_fwm_prao,4.7612391452456215e-05
+F42,Random Forest,9,koi_fwm_pdeco,0.0005036430031625239
+F42,Random Forest,9,koi_dicco_mra,0.0009714675100030101
+F42,Random Forest,9,koi_dicco_mdec,0.000444236716579649
+F42,Random Forest,9,koi_dicco_msky,0.005177083151328765
+F42,Random Forest,9,koi_dikco_mra,0.0020425279122185057
+F42,Random Forest,9,koi_dikco_mdec,0.0006517219086890514
+F42,Random Forest,9,koi_dikco_msky,0.04050460398721019
+F42,Random Forest,10,koi_period,0.0016374929418408123
+F42,Random Forest,10,koi_impact,0.002482721188484538
+F42,Random Forest,10,koi_duration,0.003633474715375651
+F42,Random Forest,10,koi_depth,0.0038396386222472765
+F42,Random Forest,10,koi_ror,0.007143513715808969
+F42,Random Forest,10,koi_dor,0.00783685475293161
+F42,Random Forest,10,koi_incl,0.001458029668343097
+F42,Random Forest,10,koi_sma,0.0013612945867748528
+F42,Random Forest,10,koi_ldm_coeff1,-0.0006758324250740744
+F42,Random Forest,10,koi_ldm_coeff2,-0.0004512844755514278
+F42,Random Forest,10,koi_prad,0.019945810845709743
+F42,Random Forest,10,koi_teq,0.0005165040554322875
+F42,Random Forest,10,koi_insol,0.00031646816277757227
+F42,Random Forest,10,koi_model_snr,0.0036343501459780827
+F42,Random Forest,10,koi_num_transits,0.0017915687278680092
+F42,Random Forest,10,koi_max_sngle_ev,0.002185512498960418
+F42,Random Forest,10,koi_max_mult_ev,0.0030434344893393917
+F42,Random Forest,10,koi_steff,-0.0003182190239824134
+F42,Random Forest,10,koi_slogg,-8.316590723067563e-06
+F42,Random Forest,10,koi_srad,-0.00026788176434284773
+F42,Random Forest,10,koi_kepmag,5.296355144683851e-05
+F42,Random Forest,10,koi_smet,-6.040471156751881e-05
+F42,Random Forest,10,koi_srho,0.0019106272897981835
+F42,Random Forest,10,koi_smass,-0.0002687571949452572
+F42,Random Forest,10,koi_gmag,-7.178530939904171e-05
+F42,Random Forest,10,koi_rmag,-0.0003746842978390008
+F42,Random Forest,10,koi_imag,7.178530939910832e-05
+F42,Random Forest,10,koi_zmag,-0.0006040471156750548
+F42,Random Forest,10,koi_jmag,-9.148249795365437e-05
+F42,Random Forest,10,koi_hmag,-2.7138348675292967e-05
+F42,Random Forest,10,koi_kmag,-0.00022586109542628298
+F42,Random Forest,10,koi_fwm_stat_sig,0.0015753373690683635
+F42,Random Forest,10,koi_fwm_srao,0.0006705798414595287
+F42,Random Forest,10,koi_fwm_sdeco,0.00010592710289372142
+F42,Random Forest,10,koi_fwm_prao,0.0009559702178508989
+F42,Random Forest,10,koi_fwm_pdeco,-0.00020528847626926082
+F42,Random Forest,10,koi_dicco_mra,-0.00017508612048546812
+F42,Random Forest,10,koi_dicco_mdec,0.00019259473253405713
+F42,Random Forest,10,koi_dicco_msky,0.0023071973526978653
+F42,Random Forest,10,koi_dikco_mra,0.0012890715620746506
+F42,Random Forest,10,koi_dikco_mdec,0.001013748637611145
+F42,Random Forest,10,koi_dikco_msky,0.015882499704542186
+F42,HistGradientBoosting,1,koi_period,0.0025439868607272766
+F42,HistGradientBoosting,1,koi_impact,0.0009059458703895684
+F42,HistGradientBoosting,1,koi_duration,0.003095242255342279
+F42,HistGradientBoosting,1,koi_depth,0.008179721489350667
+F42,HistGradientBoosting,1,koi_ror,0.004763860010832977
+F42,HistGradientBoosting,1,koi_dor,0.014337008369297521
+F42,HistGradientBoosting,1,koi_incl,0.001105131654814584
+F42,HistGradientBoosting,1,koi_sma,0.0005730959411529124
+F42,HistGradientBoosting,1,koi_ldm_coeff1,-0.0003843936190658148
+F42,HistGradientBoosting,1,koi_ldm_coeff2,0.0004769975363864365
+F42,HistGradientBoosting,1,koi_prad,0.01894449006691956
+F42,HistGradientBoosting,1,koi_teq,9.435116104352658e-05
+F42,HistGradientBoosting,1,koi_insol,0.0008212045498227516
+F42,HistGradientBoosting,1,koi_model_snr,0.004749008439187264
+F42,HistGradientBoosting,1,koi_num_transits,0.002253944402704833
+F42,HistGradientBoosting,1,koi_max_sngle_ev,0.005876854262401121
+F42,HistGradientBoosting,1,koi_max_mult_ev,0.002817430503380969
+F42,HistGradientBoosting,1,koi_steff,0.0001799661034718847
+F42,HistGradientBoosting,1,koi_slogg,0.00020005940628666785
+F42,HistGradientBoosting,1,koi_srad,-2.184054653775469e-05
+F42,HistGradientBoosting,1,koi_kepmag,-0.00021665822165526372
+F42,HistGradientBoosting,1,koi_smet,0.005235615816050298
+F42,HistGradientBoosting,1,koi_srho,0.002742299023290884
+F42,HistGradientBoosting,1,koi_smass,-0.0002935369454684533
+F42,HistGradientBoosting,1,koi_gmag,4.7175580521852115e-05
+F42,HistGradientBoosting,1,koi_rmag,5.9406286583008064e-05
+F42,HistGradientBoosting,1,koi_imag,-1.4851571645646543e-05
+F42,HistGradientBoosting,1,koi_zmag,0.00023238341516265137
+F42,HistGradientBoosting,1,koi_jmag,0.0001607464225185762
+F42,HistGradientBoosting,1,koi_hmag,0.00011531808571987323
+F42,HistGradientBoosting,1,koi_kmag,-5.3290933552285755e-05
+F42,HistGradientBoosting,1,koi_fwm_stat_sig,0.001656387049429653
+F42,HistGradientBoosting,1,koi_fwm_srao,0.005571086610871401
+F42,HistGradientBoosting,1,koi_fwm_sdeco,0.004735904111264589
+F42,HistGradientBoosting,1,koi_fwm_prao,0.0017088043611204196
+F42,HistGradientBoosting,1,koi_fwm_pdeco,0.0008596439117293242
+F42,HistGradientBoosting,1,koi_dicco_mra,0.0008954624080514062
+F42,HistGradientBoosting,1,koi_dicco_mdec,-0.00024024601191614537
+F42,HistGradientBoosting,1,koi_dicco_msky,0.002622612828263526
+F42,HistGradientBoosting,1,koi_dikco_mra,0.0006508482868275767
+F42,HistGradientBoosting,1,koi_dikco_mdec,-4.1060227491063195e-05
+F42,HistGradientBoosting,1,koi_dikco_msky,0.017827127706043798
+F42,HistGradientBoosting,2,koi_period,0.0015856236786469414
+F42,HistGradientBoosting,2,koi_impact,0.0005416455541383813
+F42,HistGradientBoosting,2,koi_duration,0.0029283804797931357
+F42,HistGradientBoosting,2,koi_depth,0.007162825642548909
+F42,HistGradientBoosting,2,koi_ror,0.002969440707284288
+F42,HistGradientBoosting,2,koi_dor,0.014286338301329683
+F42,HistGradientBoosting,2,koi_incl,0.0005224258731850506
+F42,HistGradientBoosting,2,koi_sma,4.1933849352648875e-05
+F42,HistGradientBoosting,2,koi_ldm_coeff1,-0.00023500428074709755
+F42,HistGradientBoosting,2,koi_ldm_coeff2,-0.000442926283787326
+F42,HistGradientBoosting,2,koi_prad,0.023155347439414296
+F42,HistGradientBoosting,2,koi_teq,0.0003599322069435695
+F42,HistGradientBoosting,2,koi_insol,0.0011846312442123086
+F42,HistGradientBoosting,2,koi_model_snr,0.002810441528488794
+F42,HistGradientBoosting,2,koi_num_transits,0.0022670487306274633
+F42,HistGradientBoosting,2,koi_max_sngle_ev,0.00299564936312966
+F42,HistGradientBoosting,2,koi_max_mult_ev,0.0021447416700155265
+F42,HistGradientBoosting,2,koi_steff,0.00045952509915605513
+F42,HistGradientBoosting,2,koi_slogg,0.0006027990844442943
+F42,HistGradientBoosting,2,koi_srad,-2.620865584557208e-06
+F42,HistGradientBoosting,2,koi_kepmag,8.561494242833589e-05
+F42,HistGradientBoosting,2,koi_smet,0.0025134100955742423
+F42,HistGradientBoosting,2,koi_srho,0.0015943598972620655
+F42,HistGradientBoosting,2,koi_smass,0.00033372355109810846
+F42,HistGradientBoosting,2,koi_gmag,0.000189575943948439
+F42,HistGradientBoosting,2,koi_rmag,-0.00023849876819324046
+F42,HistGradientBoosting,2,koi_imag,-0.0001511365820417998
+F42,HistGradientBoosting,2,koi_zmag,-0.0001266751699194435
+F42,HistGradientBoosting,2,koi_jmag,-0.00027955899568432585
+F42,HistGradientBoosting,2,koi_hmag,-0.0002018066500096616
+F42,HistGradientBoosting,2,koi_kmag,8.736218615190694e-07
+F42,HistGradientBoosting,2,koi_fwm_stat_sig,0.002317718798595192
+F42,HistGradientBoosting,2,koi_fwm_srao,0.0026776510055387835
+F42,HistGradientBoosting,2,koi_fwm_sdeco,0.0020634948368948303
+F42,HistGradientBoosting,2,koi_fwm_prao,0.000493596351755099
+F42,HistGradientBoosting,2,koi_fwm_pdeco,0.0005259203606311047
+F42,HistGradientBoosting,2,koi_dicco_mra,0.0006683207240577582
+F42,HistGradientBoosting,2,koi_dicco_mdec,0.000311883004560265
+F42,HistGradientBoosting,2,koi_dicco_msky,0.0005713486974298077
+F42,HistGradientBoosting,2,koi_dikco_mra,0.0016493980745373449
+F42,HistGradientBoosting,2,koi_dikco_mdec,0.0002533503398388648
+F42,HistGradientBoosting,2,koi_dikco_msky,0.02262855345692174
+F42,HistGradientBoosting,3,koi_period,0.0008771163489596168
+F42,HistGradientBoosting,3,koi_impact,0.0018512047245471176
+F42,HistGradientBoosting,3,koi_duration,0.005207659916481866
+F42,HistGradientBoosting,3,koi_depth,0.0056304928974542975
+F42,HistGradientBoosting,3,koi_ror,0.002187549141229761
+F42,HistGradientBoosting,3,koi_dor,0.011985218318103308
+F42,HistGradientBoosting,3,koi_incl,0.0006054199500289403
+F42,HistGradientBoosting,3,koi_sma,0.0002760645082383162
+F42,HistGradientBoosting,3,koi_ldm_coeff1,0.0002070483811787538
+F42,HistGradientBoosting,3,koi_ldm_coeff2,0.0003057676515297203
+F42,HistGradientBoosting,3,koi_prad,0.019525448604825968
+F42,HistGradientBoosting,3,koi_teq,0.0006753096989499996
+F42,HistGradientBoosting,3,koi_insol,-4.4554714937117267e-05
+F42,HistGradientBoosting,3,koi_model_snr,0.006781926510929059
+F42,HistGradientBoosting,3,koi_num_transits,0.004669508849789538
+F42,HistGradientBoosting,3,koi_max_sngle_ev,0.002919644261178078
+F42,HistGradientBoosting,3,koi_max_mult_ev,0.0014353607184666827
+F42,HistGradientBoosting,3,koi_steff,0.00045078888054101985
+F42,HistGradientBoosting,3,koi_slogg,0.0005110687889854582
+F42,HistGradientBoosting,3,koi_srad,0.00048573375500149396
+F42,HistGradientBoosting,3,koi_kepmag,5.416455541387144e-05
+F42,HistGradientBoosting,3,koi_smet,0.0040658361434837255
+F42,HistGradientBoosting,3,koi_srho,0.003100483986511371
+F42,HistGradientBoosting,3,koi_smass,0.00046476683032525834
+F42,HistGradientBoosting,3,koi_gmag,5.503817727541272e-05
+F42,HistGradientBoosting,3,koi_rmag,3.145038701455327e-05
+F42,HistGradientBoosting,3,koi_imag,0.00014327398528835023
+F42,HistGradientBoosting,3,koi_zmag,8.910942987441217e-05
+F42,HistGradientBoosting,3,koi_jmag,-0.00011182359827366373
+F42,HistGradientBoosting,3,koi_hmag,0.0003206192231755223
+F42,HistGradientBoosting,3,koi_kmag,0.0008430450963605284
+F42,HistGradientBoosting,3,koi_fwm_stat_sig,0.0027309419390911804
+F42,HistGradientBoosting,3,koi_fwm_srao,0.002763265947967097
+F42,HistGradientBoosting,3,koi_fwm_sdeco,0.00293274858910082
+F42,HistGradientBoosting,3,koi_fwm_prao,0.0006604581273042421
+F42,HistGradientBoosting,3,koi_fwm_pdeco,0.00042021211538807447
+F42,HistGradientBoosting,3,koi_dicco_mra,0.0011077525203991635
+F42,HistGradientBoosting,3,koi_dicco_mdec,0.000132790522950077
+F42,HistGradientBoosting,3,koi_dicco_msky,0.0016223157968305647
+F42,HistGradientBoosting,3,koi_dikco_mra,0.0010413572589241138
+F42,HistGradientBoosting,3,koi_dikco_mdec,0.00047787115824793336
+F42,HistGradientBoosting,3,koi_dikco_msky,0.023559834361295117
+F42,HistGradientBoosting,4,koi_period,0.0015898585236026497
+F42,HistGradientBoosting,4,koi_impact,0.0010278050147077833
+F42,HistGradientBoosting,4,koi_duration,0.002545874772376977
+F42,HistGradientBoosting,4,koi_depth,0.004188261661296977
+F42,HistGradientBoosting,4,koi_ror,0.0023821613671381357
+F42,HistGradientBoosting,4,koi_dor,0.01059584675724885
+F42,HistGradientBoosting,4,koi_incl,0.0005585516178734818
+F42,HistGradientBoosting,4,koi_sma,0.0009656464490823913
+F42,HistGradientBoosting,4,koi_ldm_coeff1,-0.00012694354951690024
+F42,HistGradientBoosting,4,koi_ldm_coeff2,0.0003177966101693741
+F42,HistGradientBoosting,4,koi_prad,0.02884069897744772
+F42,HistGradientBoosting,4,koi_teq,0.0004184759770273994
+F42,HistGradientBoosting,4,koi_insol,0.00012256618574020274
+F42,HistGradientBoosting,4,koi_model_snr,0.006173833870289802
+F42,HistGradientBoosting,4,koi_num_transits,0.0022342064714945264
+F42,HistGradientBoosting,4,koi_max_sngle_ev,0.0036358383527103745
+F42,HistGradientBoosting,4,koi_max_mult_ev,0.0019444249894941868
+F42,HistGradientBoosting,4,koi_steff,-6.916234766791707e-05
+F42,HistGradientBoosting,4,koi_slogg,0.00040446841294283775
+F42,HistGradientBoosting,4,koi_srad,0.00013920016809059187
+F42,HistGradientBoosting,4,koi_kepmag,0.00027927580893671866
+F42,HistGradientBoosting,4,koi_smet,0.0018682588597841888
+F42,HistGradientBoosting,4,koi_srho,0.0006741140215715591
+F42,HistGradientBoosting,4,koi_smass,-5.953214735967549e-05
+F42,HistGradientBoosting,4,koi_gmag,0.00026439277209675536
+F42,HistGradientBoosting,4,koi_rmag,0.00014620395013291708
+F42,HistGradientBoosting,4,koi_imag,3.9396273987812866e-05
+F42,HistGradientBoosting,4,koi_zmag,0.00030991735537178045
+F42,HistGradientBoosting,4,koi_jmag,0.00016721529625984832
+F42,HistGradientBoosting,4,koi_hmag,5.1652892561837584e-05
+F42,HistGradientBoosting,4,koi_kmag,0.0007590348788344859
+F42,HistGradientBoosting,4,koi_fwm_stat_sig,0.004072699257598966
+F42,HistGradientBoosting,4,koi_fwm_srao,0.0033556870710182763
+F42,HistGradientBoosting,4,koi_fwm_sdeco,0.001998704300322074
+F42,HistGradientBoosting,4,koi_fwm_prao,0.0019269155343884625
+F42,HistGradientBoosting,4,koi_fwm_pdeco,0.0005165289256196859
+F42,HistGradientBoosting,4,koi_dicco_mra,0.0007949292618012027
+F42,HistGradientBoosting,4,koi_dicco_mdec,0.0004176005042721309
+F42,HistGradientBoosting,4,koi_dicco_msky,0.002530991735537036
+F42,HistGradientBoosting,4,koi_dikco_mra,0.003078162207591939
+F42,HistGradientBoosting,4,koi_dikco_mdec,0.00043510995937798833
+F42,HistGradientBoosting,4,koi_dikco_msky,0.024851169631600944
+F42,HistGradientBoosting,5,koi_period,0.0024311878414343237
+F42,HistGradientBoosting,5,koi_impact,0.0005375402717466615
+F42,HistGradientBoosting,5,koi_duration,0.0023970444039780993
+F42,HistGradientBoosting,5,koi_depth,0.004953424849418631
+F42,HistGradientBoosting,5,koi_ror,0.00280151281692107
+F42,HistGradientBoosting,5,koi_dor,0.013913888499789872
+F42,HistGradientBoosting,5,koi_incl,0.00022061913433246705
+F42,HistGradientBoosting,5,koi_sma,0.00043861185039917316
+F42,HistGradientBoosting,5,koi_ldm_coeff1,-2.6264182658697342e-05
+F42,HistGradientBoosting,5,koi_ldm_coeff2,0.00020310967922672064
+F42,HistGradientBoosting,5,koi_prad,0.02073732315450332
+F42,HistGradientBoosting,5,koi_teq,-0.0002591399355652335
+F42,HistGradientBoosting,5,koi_insol,0.0002889060092449602
+F42,HistGradientBoosting,5,koi_model_snr,0.002317376383246894
+F42,HistGradientBoosting,5,koi_num_transits,0.0013543563524303082
+F42,HistGradientBoosting,5,koi_max_sngle_ev,0.006192218798150928
+F42,HistGradientBoosting,5,koi_max_mult_ev,0.0016765303263761798
+F42,HistGradientBoosting,5,koi_steff,0.00023287575290649177
+F42,HistGradientBoosting,5,koi_slogg,0.0007056310407619782
+F42,HistGradientBoosting,5,koi_srad,0.00029678526404250947
+F42,HistGradientBoosting,5,koi_kepmag,-0.00014270205911195432
+F42,HistGradientBoosting,5,koi_smet,0.0030326376243170914
+F42,HistGradientBoosting,5,koi_srho,0.0021361535229023508
+F42,HistGradientBoosting,5,koi_smass,0.0003090418826165564
+F42,HistGradientBoosting,5,koi_gmag,-0.00015846056870711945
+F42,HistGradientBoosting,5,koi_rmag,8.141896624174194e-05
+F42,HistGradientBoosting,5,koi_imag,0.00044386468693089485
+F42,HistGradientBoosting,5,koi_zmag,-0.00024775878974652165
+F42,HistGradientBoosting,5,koi_jmag,0.0006802423308586381
+F42,HistGradientBoosting,5,koi_hmag,0.00026439277209691083
+F42,HistGradientBoosting,5,koi_kmag,1.1381145818689653e-05
+F42,HistGradientBoosting,5,koi_fwm_stat_sig,0.0015837302143157038
+F42,HistGradientBoosting,5,koi_fwm_srao,0.0023392632021290716
+F42,HistGradientBoosting,5,koi_fwm_sdeco,0.003650721389550271
+F42,HistGradientBoosting,5,koi_fwm_prao,0.0014996848298080457
+F42,HistGradientBoosting,5,koi_fwm_pdeco,0.0005489214175654622
+F42,HistGradientBoosting,5,koi_dicco_mra,0.0029827356772656353
+F42,HistGradientBoosting,5,koi_dicco_mdec,0.00017421907830221793
+F42,HistGradientBoosting,5,koi_dicco_msky,0.0023348858383526404
+F42,HistGradientBoosting,5,koi_dikco_mra,0.00042810617733570757
+F42,HistGradientBoosting,5,koi_dikco_mdec,0.0015180697576690828
+F42,HistGradientBoosting,5,koi_dikco_msky,0.02468220338983047
+F42,HistGradientBoosting,6,koi_period,0.002716591959658299
+F42,HistGradientBoosting,6,koi_impact,0.00038520801232670986
+F42,HistGradientBoosting,6,koi_duration,0.004023672783303067
+F42,HistGradientBoosting,6,koi_depth,0.005709833309987466
+F42,HistGradientBoosting,6,koi_ror,0.0017789606387450085
+F42,HistGradientBoosting,6,koi_dor,0.012876453284773826
+F42,HistGradientBoosting,6,koi_incl,9.892842134764379e-05
+F42,HistGradientBoosting,6,koi_sma,0.0002468833169912532
+F42,HistGradientBoosting,6,koi_ldm_coeff1,-0.00047275528785539755
+F42,HistGradientBoosting,6,koi_ldm_coeff2,-6.828687491240437e-05
+F42,HistGradientBoosting,6,koi_prad,0.025538415744502108
+F42,HistGradientBoosting,6,koi_teq,9.717747583701808e-05
+F42,HistGradientBoosting,6,koi_insol,0.0002363776439277876
+F42,HistGradientBoosting,6,koi_model_snr,0.006622951393752729
+F42,HistGradientBoosting,6,koi_num_transits,0.004980564504832685
+F42,HistGradientBoosting,6,koi_max_sngle_ev,0.002945965821543739
+F42,HistGradientBoosting,6,koi_max_mult_ev,0.0011547485642247723
+F42,HistGradientBoosting,6,koi_steff,-0.00016021151421763413
+F42,HistGradientBoosting,6,koi_slogg,0.0004473665779521685
+F42,HistGradientBoosting,6,koi_srad,-8.141896624174194e-05
+F42,HistGradientBoosting,6,koi_kepmag,0.00039834010365602524
+F42,HistGradientBoosting,6,koi_smet,0.007072068917215346
+F42,HistGradientBoosting,6,koi_srho,0.003156954755568142
+F42,HistGradientBoosting,6,koi_smass,-0.00021536629780072314
+F42,HistGradientBoosting,6,koi_gmag,0.0002757739179157115
+F42,HistGradientBoosting,6,koi_rmag,-6.653592940177865e-05
+F42,HistGradientBoosting,6,koi_imag,0.00035894382966810133
+F42,HistGradientBoosting,6,koi_zmag,0.00020135873371627256
+F42,HistGradientBoosting,6,koi_jmag,0.00015145678666486084
+F42,HistGradientBoosting,6,koi_hmag,0.0005690572909371916
+F42,HistGradientBoosting,6,koi_kmag,0.00042460428631472256
+F42,HistGradientBoosting,6,koi_fwm_stat_sig,0.0017124247093430966
+F42,HistGradientBoosting,6,koi_fwm_srao,0.0027428561423169296
+F42,HistGradientBoosting,6,koi_fwm_sdeco,0.002564259700238236
+F42,HistGradientBoosting,6,koi_fwm_prao,0.00036244572068924177
+F42,HistGradientBoosting,6,koi_fwm_pdeco,0.00011206051267693695
+F42,HistGradientBoosting,6,koi_dicco_mra,0.0015434584675725783
+F42,HistGradientBoosting,6,koi_dicco_mdec,0.00014270205911202095
+F42,HistGradientBoosting,6,koi_dicco_msky,0.002276229163748522
+F42,HistGradientBoosting,6,koi_dikco_mra,0.0009017369379465956
+F42,HistGradientBoosting,6,koi_dikco_mdec,0.0008623406639586051
+F42,HistGradientBoosting,6,koi_dikco_msky,0.032699782882756746
+F42,HistGradientBoosting,7,koi_period,0.002530991735537236
+F42,HistGradientBoosting,7,koi_impact,0.0012563034038380661
+F42,HistGradientBoosting,7,koi_duration,0.002433814259700284
+F42,HistGradientBoosting,7,koi_depth,0.006650528785544174
+F42,HistGradientBoosting,7,koi_ror,0.0018739494326936556
+F42,HistGradientBoosting,7,koi_dor,0.017944565065135264
+F42,HistGradientBoosting,7,koi_incl,0.0005165289256198857
+F42,HistGradientBoosting,7,koi_sma,0.000424604286314656
+F42,HistGradientBoosting,7,koi_ldm_coeff1,0.000274022972405108
+F42,HistGradientBoosting,7,koi_ldm_coeff2,2.582644628101871e-05
+F42,HistGradientBoosting,7,koi_prad,0.03120535088948031
+F42,HistGradientBoosting,7,koi_teq,0.0004920156884718585
+F42,HistGradientBoosting,7,koi_insol,0.00013307185880377935
+F42,HistGradientBoosting,7,koi_model_snr,0.005367961199047522
+F42,HistGradientBoosting,7,koi_num_transits,0.002685512676845514
+F42,HistGradientBoosting,7,koi_max_sngle_ev,0.005214753466872146
+F42,HistGradientBoosting,7,koi_max_mult_ev,0.002191746042863163
+F42,HistGradientBoosting,7,koi_steff,-0.00011381145818740723
+F42,HistGradientBoosting,7,koi_slogg,9.192463930527417e-05
+F42,HistGradientBoosting,7,koi_srad,4.640005603027131e-05
+F42,HistGradientBoosting,7,koi_kepmag,0.00014313979548958856
+F42,HistGradientBoosting,7,koi_smet,0.004604111220058882
+F42,HistGradientBoosting,7,koi_srho,0.001679594481019775
+F42,HistGradientBoosting,7,koi_smass,-3.326796470088933e-05
+F42,HistGradientBoosting,7,koi_gmag,0.00039177405799133423
+F42,HistGradientBoosting,7,koi_rmag,-0.00026483050847454505
+F42,HistGradientBoosting,7,koi_imag,-9.761521221454127e-05
+F42,HistGradientBoosting,7,koi_zmag,-6.609819302421105e-05
+F42,HistGradientBoosting,7,koi_jmag,-0.00028540411822381985
+F42,HistGradientBoosting,7,koi_hmag,-4.46491105196678e-05
+F42,HistGradientBoosting,7,koi_kmag,6.478498389135278e-05
+F42,HistGradientBoosting,7,koi_fwm_stat_sig,0.002026281692113785
+F42,HistGradientBoosting,7,koi_fwm_srao,0.003471687211093988
+F42,HistGradientBoosting,7,koi_fwm_sdeco,0.005314119624597336
+F42,HistGradientBoosting,7,koi_fwm_prao,0.0007927405799132093
+F42,HistGradientBoosting,7,koi_fwm_pdeco,0.000188664378764547
+F42,HistGradientBoosting,7,koi_dicco_mra,0.0004819477517859827
+F42,HistGradientBoosting,7,koi_dicco_mdec,-0.0001317586496708101
+F42,HistGradientBoosting,7,koi_dicco_msky,0.0014427791007143975
+F42,HistGradientBoosting,7,koi_dikco_mra,0.0027564259700238345
+F42,HistGradientBoosting,7,koi_dikco_mdec,-0.0003484381566045469
+F42,HistGradientBoosting,7,koi_dikco_msky,0.03330692323854891
+F42,HistGradientBoosting,8,koi_period,0.0027787505252836685
+F42,HistGradientBoosting,8,koi_impact,0.0007231404958678133
+F42,HistGradientBoosting,8,koi_duration,0.0024749614791987895
+F42,HistGradientBoosting,8,koi_depth,0.006905729093710611
+F42,HistGradientBoosting,8,koi_ror,0.0009744011766353644
+F42,HistGradientBoosting,8,koi_dor,0.013561948452164163
+F42,HistGradientBoosting,8,koi_incl,0.00041234766774063126
+F42,HistGradientBoosting,8,koi_sma,-3.76453284774092e-05
+F42,HistGradientBoosting,8,koi_ldm_coeff1,0.0003064154643507955
+F42,HistGradientBoosting,8,koi_ldm_coeff2,0.00042110239529342676
+F42,HistGradientBoosting,8,koi_prad,0.019107192884157454
+F42,HistGradientBoosting,8,koi_teq,-0.00019960778820560243
+F42,HistGradientBoosting,8,koi_insol,0.0007143857683149068
+F42,HistGradientBoosting,8,koi_model_snr,0.002546750245132445
+F42,HistGradientBoosting,8,koi_num_transits,0.004618994256898668
+F42,HistGradientBoosting,8,koi_max_sngle_ev,0.0029871130410421996
+F42,HistGradientBoosting,8,koi_max_mult_ev,0.0011932693654573613
+F42,HistGradientBoosting,8,koi_steff,0.0005926950553298393
+F42,HistGradientBoosting,8,koi_slogg,-8.667180277348585e-05
+F42,HistGradientBoosting,8,koi_srad,-0.0002950343185320392
+F42,HistGradientBoosting,8,koi_kepmag,8.754727552882092e-05
+F42,HistGradientBoosting,8,koi_smet,0.0034607438016529104
+F42,HistGradientBoosting,8,koi_srho,0.0023243801652892858
+F42,HistGradientBoosting,8,koi_smass,3.1517019190352435e-05
+F42,HistGradientBoosting,8,koi_gmag,-0.00011818882196386049
+F42,HistGradientBoosting,8,koi_rmag,-7.791707522060154e-05
+F42,HistGradientBoosting,8,koi_imag,-0.0002740229724050858
+F42,HistGradientBoosting,8,koi_zmag,-0.0002731474996498395
+F42,HistGradientBoosting,8,koi_jmag,-0.0002731474996497729
+F42,HistGradientBoosting,8,koi_hmag,-0.0002538870990334674
+F42,HistGradientBoosting,8,koi_kmag,-0.00018122286034463197
+F42,HistGradientBoosting,8,koi_fwm_stat_sig,0.0012317901666899945
+F42,HistGradientBoosting,8,koi_fwm_srao,0.003861710323574674
+F42,HistGradientBoosting,8,koi_fwm_sdeco,0.0034765023112480974
+F42,HistGradientBoosting,8,koi_fwm_prao,0.001826236167530526
+F42,HistGradientBoosting,8,koi_fwm_pdeco,0.000508649670822292
+F42,HistGradientBoosting,8,koi_dicco_mra,0.00026614371760749214
+F42,HistGradientBoosting,8,koi_dicco_mdec,0.00043861185039926196
+F42,HistGradientBoosting,8,koi_dicco_msky,0.001940923098473113
+F42,HistGradientBoosting,8,koi_dikco_mra,0.00163363216136716
+F42,HistGradientBoosting,8,koi_dikco_mdec,0.0009568917215296402
+F42,HistGradientBoosting,8,koi_dikco_msky,0.026789466311808362
+F42,HistGradientBoosting,9,koi_period,0.0019403141544214186
+F42,HistGradientBoosting,9,koi_impact,0.0008185836842381055
+F42,HistGradientBoosting,9,koi_duration,0.001748117344888489
+F42,HistGradientBoosting,9,koi_depth,0.008167490783289377
+F42,HistGradientBoosting,9,koi_ror,0.003007880069190838
+F42,HistGradientBoosting,9,koi_dor,0.00856149424283197
+F42,HistGradientBoosting,9,koi_incl,0.0008622647773138148
+F42,HistGradientBoosting,9,koi_sma,0.0006220187653976028
+F42,HistGradientBoosting,9,koi_ldm_coeff1,0.0003083885171142331
+F42,HistGradientBoosting,9,koi_ldm_coeff2,-0.00019044956580986926
+F42,HistGradientBoosting,9,koi_prad,0.019037093984239827
+F42,HistGradientBoosting,9,koi_teq,0.0003110093826987681
+F42,HistGradientBoosting,9,koi_insol,0.00012754879178100698
+F42,HistGradientBoosting,9,koi_model_snr,0.0025501022137577544
+F42,HistGradientBoosting,9,koi_num_transits,0.0019560393479287176
+F42,HistGradientBoosting,9,koi_max_sngle_ev,0.0017315185295196933
+F42,HistGradientBoosting,9,koi_max_mult_ev,0.0007181171701640343
+F42,HistGradientBoosting,9,koi_steff,0.0007294742543637156
+F42,HistGradientBoosting,9,koi_slogg,-4.717558052174109e-05
+F42,HistGradientBoosting,9,koi_srad,-0.00018957594394841681
+F42,HistGradientBoosting,9,koi_kepmag,0.0009775828630336659
+F42,HistGradientBoosting,9,koi_smet,0.0037985078538605556
+F42,HistGradientBoosting,9,koi_srho,0.0012754879178097146
+F42,HistGradientBoosting,9,koi_smass,0.000248108608669817
+F42,HistGradientBoosting,9,koi_gmag,-0.00013104327922706105
+F42,HistGradientBoosting,9,koi_rmag,0.00024985585239292176
+F42,HistGradientBoosting,9,koi_imag,0.0001738507504411624
+F42,HistGradientBoosting,9,koi_zmag,0.0004804920238323573
+F42,HistGradientBoosting,9,koi_jmag,0.0006456065556584179
+F42,HistGradientBoosting,9,koi_hmag,0.00010920273268917313
+F42,HistGradientBoosting,9,koi_kmag,0.00022976254957802756
+F42,HistGradientBoosting,9,koi_fwm_stat_sig,0.0015122394422798502
+F42,HistGradientBoosting,9,koi_fwm_srao,0.002456624674575858
+F42,HistGradientBoosting,9,koi_fwm_sdeco,0.002216378662659624
+F42,HistGradientBoosting,9,koi_fwm_prao,0.000787133297223619
+F42,HistGradientBoosting,9,koi_fwm_pdeco,0.0004979644610626277
+F42,HistGradientBoosting,9,koi_dicco_mra,0.000967099400695437
+F42,HistGradientBoosting,9,koi_dicco_mdec,-0.00029615781105307715
+F42,HistGradientBoosting,9,koi_dicco_msky,0.0014222563905439633
+F42,HistGradientBoosting,9,koi_dikco_mra,0.0016135795782154406
+F42,HistGradientBoosting,9,koi_dikco_mdec,0.00019132318767145495
+F42,HistGradientBoosting,9,koi_dikco_msky,0.026164974752328242
+F42,HistGradientBoosting,10,koi_period,0.0024153130320976545
+F42,HistGradientBoosting,10,koi_impact,0.000843039670137724
+F42,HistGradientBoosting,10,koi_duration,0.0034421931287451856
+F42,HistGradientBoosting,10,koi_depth,0.005494202460835406
+F42,HistGradientBoosting,10,koi_ror,0.004724698961301543
+F42,HistGradientBoosting,10,koi_dor,0.014848178447773997
+F42,HistGradientBoosting,10,koi_incl,0.0006136768523016478
+F42,HistGradientBoosting,10,koi_sma,0.0007414897202561832
+F42,HistGradientBoosting,10,koi_ldm_coeff1,0.00011730770072524433
+F42,HistGradientBoosting,10,koi_ldm_coeff2,0.00011293054771317479
+F42,HistGradientBoosting,10,koi_prad,0.02960881383530518
+F42,HistGradientBoosting,10,koi_teq,-0.00043246271759924684
+F42,HistGradientBoosting,10,koi_insol,-0.0002801377927768467
+F42,HistGradientBoosting,10,koi_model_snr,0.006203301248801707
+F42,HistGradientBoosting,10,koi_num_transits,0.0030421213434357773
+F42,HistGradientBoosting,10,koi_max_sngle_ev,0.0037450921171851446
+F42,HistGradientBoosting,10,koi_max_mult_ev,0.0036715559465811953
+F42,HistGradientBoosting,10,koi_steff,0.000364179130609843
+F42,HistGradientBoosting,10,koi_slogg,0.0006084242686870578
+F42,HistGradientBoosting,10,koi_srad,4.0269807711634796e-05
+F42,HistGradientBoosting,10,koi_kepmag,0.0001960964549437616
+F42,HistGradientBoosting,10,koi_smet,0.004122402706831396
+F42,HistGradientBoosting,10,koi_srho,0.0021456804065498767
+F42,HistGradientBoosting,10,koi_smass,-0.00027576063976464393
+F42,HistGradientBoosting,10,koi_gmag,0.00047710967832301774
+F42,HistGradientBoosting,10,koi_rmag,7.266074000147337e-05
+F42,HistGradientBoosting,10,koi_imag,-0.00015232492482242233
+F42,HistGradientBoosting,10,koi_zmag,-0.00044296788482842684
+F42,HistGradientBoosting,10,koi_jmag,0.0001321900209665827
+F42,HistGradientBoosting,10,koi_hmag,0.00032741104530789047
+F42,HistGradientBoosting,10,koi_kmag,4.202066891645373e-05
+F42,HistGradientBoosting,10,koi_fwm_stat_sig,0.0003554248245855707
+F42,HistGradientBoosting,10,koi_fwm_srao,0.002860031778130856
+F42,HistGradientBoosting,10,koi_fwm_sdeco,0.0016160448920812698
+F42,HistGradientBoosting,10,koi_fwm_prao,0.0011030425590586868
+F42,HistGradientBoosting,10,koi_fwm_pdeco,0.0006031716850725344
+F42,HistGradientBoosting,10,koi_dicco_mra,0.0007301091224245493
+F42,HistGradientBoosting,10,koi_dicco_mdec,0.00010505167229124535
+F42,HistGradientBoosting,10,koi_dicco_msky,0.0009025689511027668
+F42,HistGradientBoosting,10,koi_dikco_mra,0.0031191592364493647
+F42,HistGradientBoosting,10,koi_dikco_mdec,3.5017224097044775e-06
+F42,HistGradientBoosting,10,koi_dikco_msky,0.019299743061118167
